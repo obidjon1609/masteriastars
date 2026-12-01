@@ -1,0 +1,6 @@
+{
+  "name": "StarsFlow — Telegram Stars Seller Bot",
+  "description": "Telegram Stars sotuvchi bot, Fragment API, Click/Payme/CryptoBot to'lov integratsiyalari va jonli bot simulyatori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
